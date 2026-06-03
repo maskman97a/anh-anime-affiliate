@@ -1,0 +1,8 @@
+frame:0    pts:0       pts_time:0
+lavfi.scene_score=0.000000
+frame:75   pts:75075   pts_time:2.502500
+lavfi.scene_score=0.421групп
+frame:126  pts:126126  pts_time:4.204200
+lavfi.scene_score=0.388123
+frame:162  pts:162162  pts_time:5.405400
+lavfi.scene_score=0.512000
